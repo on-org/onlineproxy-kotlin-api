@@ -13,7 +13,7 @@ plugins {
     id("com.diffplug.spotless") version "8.11.0"
 }
 
-group = "ru.onlinesim"
+group = "io.github.s00d"
 version = "1.0.0"
 description = "Kotlin coroutines client for the OnlineProxy API: buy mobile proxies, manage and rotate them."
 
@@ -150,7 +150,7 @@ mavenPublishing {
     if (providers.gradleProperty("signingInMemoryKey").isPresent) {
         signAllPublications()
     }
-    coordinates("ru.onlinesim", "onlineproxy-kotlin", version.toString())
+    coordinates("io.github.s00d", "onlineproxy-kotlin", version.toString())
 
     pom {
         name.set("onlineproxy-kotlin")

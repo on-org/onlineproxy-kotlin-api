@@ -16,10 +16,10 @@ repo="$root/build/m2"
 app="$root/build/smoke-app"
 fail() { echo "smoke: $*" >&2; exit 1; }
 
-rm -rf "$repo/ru/onlinesim/onlineproxy-kotlin" "$app"
+rm -rf "$repo/io/github/s00d/onlineproxy-kotlin" "$app"
 ./gradlew publishToMavenLocal "-Dmaven.repo.local=$repo" --no-daemon --quiet
 
-dir="$repo/ru/onlinesim/onlineproxy-kotlin/$version"
+dir="$repo/io/github/s00d/onlineproxy-kotlin/$version"
 base="$dir/onlineproxy-kotlin-$version"
 for f in "$base.jar" "$base-sources.jar" "$base-javadoc.jar" "$base.pom" "$base.module"; do
   [[ -s "$f" ]] || fail "missing $f"
@@ -63,7 +63,7 @@ repositories {
     maven { url = uri("$repo") }
     mavenCentral()
 }
-dependencies { implementation("ru.onlinesim:onlineproxy-kotlin:$version") }
+dependencies { implementation("io.github.s00d:onlineproxy-kotlin:$version") }
 java { targetCompatibility = JavaVersion.VERSION_11 }
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11) } }
 application { mainClass.set("MainKt") }

@@ -9,16 +9,16 @@ Kotlin/JVM on Java 11 or newer. `suspend` functions over `java.net.http`; JSON w
 
 ::code-group
 ```kotlin [Gradle (Kotlin)]
-implementation("ru.onlinesim:onlineproxy-kotlin:1.0.0")
+implementation("io.github.s00d:onlineproxy-kotlin:1.0.0")
 ```
 
 ```groovy [Gradle]
-implementation 'ru.onlinesim:onlineproxy-kotlin:1.0.0'
+implementation 'io.github.s00d:onlineproxy-kotlin:1.0.0'
 ```
 
 ```xml [Maven]
 <dependency>
-  <groupId>ru.onlinesim</groupId>
+  <groupId>io.github.s00d</groupId>
   <artifactId>onlineproxy-kotlin</artifactId>
   <version>1.0.0</version>
 </dependency>

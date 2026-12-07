@@ -1,13 +1,13 @@
 # onlineproxy-kotlin-api
 
-[![Maven Central](https://img.shields.io/maven-central/v/ru.onlinesim/onlineproxy-kotlin.svg)](https://central.sonatype.com/artifact/ru.onlinesim/onlineproxy-kotlin)
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.s00d/onlineproxy-kotlin.svg)](https://central.sonatype.com/artifact/io.github.s00d/onlineproxy-kotlin)
 [![CI](https://github.com/on-org/onlineproxy-kotlin-api/actions/workflows/ci.yml/badge.svg)](https://github.com/on-org/onlineproxy-kotlin-api/actions/workflows/ci.yml)
 
 Kotlin coroutines client for the [OnlineProxy](https://onlineproxy.io) API: buy mobile proxies, manage and rotate them.
 `suspend` functions over `java.net.http` and kotlinx-serialization; Java 11+.
 
 ```kotlin
-implementation("ru.onlinesim:onlineproxy-kotlin:1.0.0")
+implementation("io.github.s00d:onlineproxy-kotlin:1.0.0")
 ```
 
 ```kotlin

@@ -4,7 +4,7 @@
 
 First release, a port of `onlinesim-kotlin-api` to the OnlineProxy API.
 
-- `ru.onlinesim:onlineproxy-kotlin:1.0.0`, package `ru.onlineproxy.kotlin`. Kotlin/JVM, Java 11+.
+- `io.github.s00d:onlineproxy-kotlin:1.0.0`, package `ru.onlineproxy.kotlin`. Kotlin/JVM, Java 11+.
 - `OnlineProxy(apiKey, baseUrl, lang, timeout, transport, dispatcher)` with four sections of `suspend` functions:
   `client.client` (Client API: `balance`, `filters`, `tariffs`, `order`, `proxies`, `proxy`, `updateProxy`, `rotateCity`,
   `fingerprintProfiles`, `setFingerprint`, `rotate`), `client.sale` (`catalog`, `countries`, `pools`, `offer`,

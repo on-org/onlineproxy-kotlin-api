@@ -36,7 +36,7 @@ export default defineAppConfig({
   site: {
     name: 'onlineproxy-kotlin-api',
     github: 'https://github.com/on-org/onlineproxy-kotlin-api',
-    maven: 'https://central.sonatype.com/artifact/ru.onlinesim/onlineproxy-kotlin',
+    maven: 'https://central.sonatype.com/artifact/io.github.s00d/onlineproxy-kotlin',
     edit: 'https://github.com/on-org/onlineproxy-kotlin-api/edit/main/docs/content',
   },
 })
